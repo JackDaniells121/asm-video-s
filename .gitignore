@@ -1,0 +1,9 @@
+# built binary — rebuild with tmp/build.sh
+/robotics
+
+# scratch
+.DS_Store
+tmp/*.rgba
+tmp/*.png
+tmp/*.bin
+tmp/*.dSYM
