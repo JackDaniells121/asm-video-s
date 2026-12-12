@@ -12,7 +12,7 @@ Not seeing the video? `robotics.gif` is the same render as a GIF (440×248, 12 f
 
 ```
 robotics.mp4   the render (360 frames, 12 s)
-robotics.gif   the same render as a GIF, for players that cannot stream MP4
+robotics.gif   the same render as a GIF
 poster.png     a still
 robotics.s     the renderer (~1.7k lines of assembly)
 assets_*.inc   generated sine table + 5x7 bitmap font
