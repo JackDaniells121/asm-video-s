@@ -6,8 +6,13 @@ compiler, no framework. The program only calls `open`, `write` and `close` with
 raw syscalls and streams RGBA frames into ffmpeg, which does the encoding (and
 adds fade, grain, vignette and saturation as post only).
 
+https://github.com/user-attachments/assets/88b4acd2-27cd-4bd6-9ed7-e185fb45f8de
+
+Not seeing the video? `robotics.gif` is the same render as a GIF (440×248, 12 fps).
+
 ```
 robotics.mp4   the render (360 frames, 12 s)
+robotics.gif   the same render as a GIF, for players that cannot stream MP4
 poster.png     a still
 robotics.s     the renderer (~1.7k lines of assembly)
 assets_*.inc   generated sine table + 5x7 bitmap font
